@@ -1,0 +1,8 @@
+candidate	formal_replication_status	exact_pair_testability	measurement_audit_status	reason	unit	source_file
+ASAH2/FAM83B		NOT_APPLICABLE	see measurement audit	frozen 12.5 transportability catalog	perturbation-response pair / exact pair-section validation analysis	<PROJECT12_SOURCE>/12.5 Cross-section transportability/outputs/transportability_catalog.tsv
+ATG4A/LINC02021		NOT_APPLICABLE	see measurement audit	frozen 12.5 transportability catalog	perturbation-response pair / exact pair-section validation analysis	<PROJECT12_SOURCE>/12.5 Cross-section transportability/outputs/transportability_catalog.tsv
+SEMA6B/LINC02021		NOT_APPLICABLE	see measurement audit	frozen 12.5 transportability catalog	perturbation-response pair / exact pair-section validation analysis	<PROJECT12_SOURCE>/12.5 Cross-section transportability/outputs/transportability_catalog.tsv
+ASAH2/FAM83B					exact pair-section validation analysis	<PROJECT12_SOURCE>/12.5R Zero-effect transportability audit/outputs/measurement_informativeness.tsv
+ATG4A/LINC02021					exact pair-section validation analysis	<PROJECT12_SOURCE>/12.5R Zero-effect transportability audit/outputs/measurement_informativeness.tsv
+ATG4A/LINC02021					exact pair-section validation analysis	<PROJECT12_SOURCE>/12.5R Zero-effect transportability audit/outputs/measurement_informativeness.tsv
+SEMA6B/LINC02021					exact pair-section validation analysis	<PROJECT12_SOURCE>/12.5R Zero-effect transportability audit/outputs/measurement_informativeness.tsv

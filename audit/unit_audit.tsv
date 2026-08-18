@@ -1,0 +1,6 @@
+stage	unit	pseudoreplication_risk	public_handling	status
+12.1	perturbation-response pair	spot-level correlation	counts reported as pairs, not independent spot experiments	PASS
+12.2	patch-analysis unit	patches are not biological replicates	patch unit caveat repeated in README/docs	PASS
+12.3	patch-analysis unit	selection bound over observed units	Gamma described as sensitivity parameter	PASS
+12.5	exact pair-section validation analysis	same-tumor sections are not independent biological replicates	transportability not established	PASS
+13.F	dataset/stage qualification status	cell and edge counts are dependent	Project 13 not presented as independent replication	PASS

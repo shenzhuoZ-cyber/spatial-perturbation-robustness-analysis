@@ -1,0 +1,8 @@
+analysis_dimension	retained_count	unit	status	source_stage	interpretation
+initial association	177	perturbation-response pair	spatial catalog	12.1	association universe only
+comparator-supported primary universe	48	perturbation-response pair	primary comparator universe	12.1B	reference/comparator-supported subset
+latent-assignment sensitivity	5	perturbation-response pair	LATENT_ASSIGNMENT_ROBUST	12.1D	sensitivity robustness, not treatment identification
+patch robustness	5	patch-analysis-unit bounded perturbation-response pair	PATCH_BOUND_ROBUST	12.2	patch-bound robustness; patches are not biological replicates
+selection sensitivity	5	patch-analysis-unit bounded perturbation-response pair	SELECTION_BOUND_ROBUST	12.3	stable under tested Gamma sensitivity grid
+spatial-reference sensitivity	3	perturbation-response pair	INTERFERENCE_AWARE_BOUND_ROBUST_NO_IDENTIFIABLE_NEIGHBOR_GRADIENT	12.4	passed frozen CORE-FAR robustness criterion; NO_IDENTIFIABLE_NEIGHBOR_GRADIENT
+external/orthogonal validation	0	exact pair-section validation analysis	TRANSPORTABILITY_NOT_SUPPORTED	12.5/12.5R	transportability not established

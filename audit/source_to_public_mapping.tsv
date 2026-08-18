@@ -1,0 +1,32 @@
+source_project	source_file	public_file	public_role
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.1 Spatially Robust real perturbation effect/outputs/FINAL_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.1 Spatially Robust real perturbation effect/audit/outputs/FINAL_AUDIT_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.1B Comparator validity in spatial perturbation genomics/outputs/FINAL_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.1C Treatment assignment identifiability/outputs/FINAL_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.1D Latent treatment assignment sensitivity/outputs/FINAL_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.2 Patch-aware robustness under latent treatment uncertainty/outputs/FINAL_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.2 Patch-aware robustness under latent treatment uncertainty/outputs/primary_patch_robustness_catalog.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.3 Endpoint selection sensitivity/outputs/FINAL_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.3 Endpoint selection sensitivity/outputs/selection_sensitivity_catalog.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.4 Spatial interference sensitivity/outputs/FINAL_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.4 Spatial interference sensitivity/outputs/interference_sensitivity_catalog.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.5 Cross-section transportability/outputs/FINAL_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.5 Cross-section transportability/outputs/transportability_catalog.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.5R Zero-effect transportability audit/outputs/FINAL_AUDIT_REPORT.md	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.5R Zero-effect transportability audit/outputs/measurement_informativeness.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.5R Zero-effect transportability audit/outputs/pair_level_audit_summary.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.6 Final evidence synthesis/code/synthesis_pipeline.py	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.6 Final evidence synthesis/outputs/evidence_ladder.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.6 Final evidence synthesis/outputs/final_evidence_states.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.6 Final evidence synthesis/outputs/final_primary_pair_catalog.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.6 Final evidence synthesis/outputs/full_pair_evidence_lineage.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.6 Final evidence synthesis/outputs/project_stopping_decision.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT12_SOURCE	<PROJECT12_SOURCE>/12.6 Final evidence synthesis/outputs/publication_claims_matrix.tsv	results/*; docs/*; audit/*	primary source-derived evidence
+PROJECT13_SOURCE	<PROJECT13_SOURCE>/13.F Branch2 Final Synthesis/00_governance/source_manifest.tsv	results/secondary_dataset_qualification.tsv; docs/branch2_data_qualification.md	secondary qualification case study
+PROJECT13_SOURCE	<PROJECT13_SOURCE>/13.F Branch2 Final Synthesis/01_stage_history/branch2_stage_history.tsv	results/secondary_dataset_qualification.tsv; docs/branch2_data_qualification.md	secondary qualification case study
+PROJECT13_SOURCE	<PROJECT13_SOURCE>/13.F Branch2 Final Synthesis/02_evidence_funnel/evidence_funnel.tsv	results/secondary_dataset_qualification.tsv; docs/branch2_data_qualification.md	secondary qualification case study
+PROJECT13_SOURCE	<PROJECT13_SOURCE>/13.F Branch2 Final Synthesis/03_supported_findings/claim_evidence_matrix.tsv	results/secondary_dataset_qualification.tsv; docs/branch2_data_qualification.md	secondary qualification case study
+PROJECT13_SOURCE	<PROJECT13_SOURCE>/13.F Branch2 Final Synthesis/05_failure_analysis/failure_root_cause.tsv	results/secondary_dataset_qualification.tsv; docs/branch2_data_qualification.md	secondary qualification case study
+PROJECT13_SOURCE	<PROJECT13_SOURCE>/13.F Branch2 Final Synthesis/07_branch_decision/branch2_final_status_table.tsv	results/secondary_dataset_qualification.tsv; docs/branch2_data_qualification.md	secondary qualification case study
+PROJECT13_SOURCE	<PROJECT13_SOURCE>/13.F Branch2 Final Synthesis/outputs/FINAL_REPORT.md	results/secondary_dataset_qualification.tsv; docs/branch2_data_qualification.md	secondary qualification case study
+PROJECT13_SOURCE	<PROJECT13_SOURCE>/13.F Branch2 Final Synthesis/outputs/PROJECT_13_FINAL_SUMMARY.tsv	results/secondary_dataset_qualification.tsv; docs/branch2_data_qualification.md	secondary qualification case study

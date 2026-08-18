@@ -1,0 +1,4 @@
+dataset_id	project_role	modality	public_source	redistributed_here	notes
+GSE319277	Project 12 primary spatial perturbation source	Perturb-DBiT / spatial perturbation transcriptomics	GEO/source repository recorded in source outputs	NO	HT29 lung1214 and additional Bru.LC.* sections used in frozen source analysis
+GSE319123 / GSM9511110	Project 12 orthogonal feasibility source	Xenium processed cells/features	GEO/source repository recorded in source outputs	NO	Exact-pair validation was ORTHOGONAL_NOT_ESTIMABLE in source outputs
+GSE274447 / GSE274058	Project 13 secondary qualification case study	public spatial perturbation dataset	GEO/source repository recorded in source outputs	NO	Used only for replication-only stopping-rule documentation

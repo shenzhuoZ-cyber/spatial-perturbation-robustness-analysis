@@ -1,0 +1,70 @@
+relative_path	size	extension	public_role	qa_status
+.gitignore	72		public file	PASS
+CITATION.cff	698	.cff	public file	PASS
+FINAL_PUBLIC_RELEASE_QA.md	452	.md	public file	PASS
+HUMAN_RELEASE_CHECKLIST.md	861	.md	public file	PASS
+HUMAN_REVIEW_CHECKLIST.md	1886	.md	public file	PASS
+LICENSE	1240		public file	PASS
+pytest.ini	41	.ini	public file	PASS
+README.md	7212	.md	public file	PASS
+requirements.txt	43	.txt	public file	PASS
+audit/authoritative_analysis_map.md	79	.md	public file	PASS
+audit/authoritative_analysis_map.tsv	2608	.tsv	public file	PASS
+audit/claim_audit.md	83446	.md	public file	PASS
+audit/full_file_inventory.tsv	232572	.tsv	public file	PASS
+audit/public_file_inventory.tsv	3926	.tsv	public file	PASS
+audit/security_audit.md	263	.md	public file	PASS
+audit/source_project_discovery.tsv	260	.tsv	public file	PASS
+audit/source_to_public_mapping.tsv	5694	.tsv	public file	PASS
+audit/unit_audit.tsv	675	.tsv	public file	PASS
+data/dataset_manifest.tsv	747	.tsv	public file	PASS
+data/README.md	458	.md	public file	PASS
+docs/branch2_data_qualification.md	576	.md	public file	PASS
+docs/data_provenance.md	674	.md	public file	PASS
+docs/estimands_and_units.md	252	.md	public file	PASS
+docs/evidence_framework.md	956	.md	public file	PASS
+docs/inferential_units.md	536	.md	public file	PASS
+docs/interference_framework.md	357	.md	public file	PASS
+docs/limitations.md	534	.md	public file	PASS
+docs/patch_robustness.md	539	.md	public file	PASS
+docs/reference_design.md	986	.md	public file	PASS
+docs/script_walkthrough.md	2215	.md	public file	PASS
+docs/selection_sensitivity.md	484	.md	public file	PASS
+docs/spatial_reference_sensitivity.md	362	.md	public file	PASS
+docs/study_design.md	556	.md	public file	PASS
+docs/transportability.md	476	.md	public file	PASS
+figures/figure1_workflow_robustness_ladder.png	25734	.png	figure	PASS
+figures/figure2_evidence_funnel.png	46880	.png	figure	PASS
+figures/figure3_candidate_robustness_matrix.png	62103	.png	figure	PASS
+figures/figure4_reference_design_schematic.png	36903	.png	figure	PASS
+figures/figure5_validation_information_classes.png	51645	.png	figure	PASS
+figures/figure6_project13_stopping_rule.png	58847	.png	figure	PASS
+results/candidate_evidence_matrix.tsv	3027	.tsv	public file	PASS
+results/candidate_summary.tsv	1719	.tsv	public file	PASS
+results/effect_retention_summary.tsv	14923	.tsv	public file	PASS
+results/evidence_funnel.tsv	2983	.tsv	public file	PASS
+results/final_evidence_states.tsv	42751	.tsv	public file	PASS
+results/key_statistics.tsv	1329	.tsv	public file	PASS
+results/patch_robustness_summary.tsv	2495	.tsv	public file	PASS
+results/README.md	1238	.md	public file	PASS
+results/result_provenance.tsv	6291	.tsv	public file	PASS
+results/robustness_summary.tsv	1104	.tsv	public file	PASS
+results/secondary_dataset_qualification.tsv	4038	.tsv	public file	PASS
+results/selection_sensitivity_summary.tsv	3003	.tsv	public file	PASS
+results/spatial_reference_summary.tsv	2401	.tsv	public file	PASS
+results/transportability_summary.tsv	1501	.tsv	public file	PASS
+scripts/01_prepare_spatial_data.py	2344	.py	public file	PASS
+scripts/02_define_reference_groups.py	2791	.py	public file	PASS
+scripts/03_effect_retention_analysis.py	1900	.py	public file	PASS
+scripts/04_patch_robustness.py	2820	.py	public file	PASS
+scripts/05_selection_sensitivity.py	2436	.py	public file	PASS
+scripts/06_spatial_reference_sensitivity.py	1779	.py	public file	PASS
+scripts/07_transportability_validation.py	2027	.py	public file	PASS
+scripts/08_evidence_synthesis.py	1004	.py	public file	PASS
+scripts/09_generate_summary.py	896	.py	public file	PASS
+src/labels.py	1393	.py	public file	PASS
+src/units.py	433	.py	public file	PASS
+src/__init__.py	71	.py	public file	PASS
+tests/test_funnel.py	2056	.py	public file	PASS
+tests/test_labels.py	2511	.py	public file	PASS
+tests/test_portability_and_policy.py	5603	.py	public file	PASS

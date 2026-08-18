@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Robustness and Transportability of Spatial Perturbation-Associated Effects"
+type: software
+authors:
+  - family-names: "Zhuo"
+    given-names: "Shen"
+version: "1.0.0"
+repository-code: "https://github.com/shenzhuoZ-cyber/spatial-perturbation-robustness-analysis"
+date-released: "2026-08-18"
+keywords:
+  - spatial perturbation transcriptomics
+  - robustness
+  - transportability
+  - interference
+  - computational biology
+license: MIT
+abstract: >-
+  Independent secondary analysis of public spatial perturbation data,
+  evaluating perturbation-associated effects under reference-design,
+  patch-level, selection-sensitivity, spatial-reference, and
+  transportability constraints with explicit information limits.

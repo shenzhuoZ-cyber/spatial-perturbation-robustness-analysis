@@ -1,0 +1,16 @@
+metric	value	unit	source
+Initial evidence universe	177	perturbation-response pairs	12.6 evidence ladder
+Comparator-supported primary universe	48	perturbation-response pairs	12.6 evidence ladder
+Latent-assignment robust primary pairs	5	perturbation-response pairs	12.6 evidence ladder
+Patch-bound robust	5	perturbation-response pairs	12.6 evidence ladder
+Selection-bound robust	5	perturbation-response pairs	12.6 evidence ladder
+Passed frozen CORE-FAR robustness criterion	3	perturbation-response pairs	12.6 evidence ladder
+Formal cross-section replication	0	perturbation-response pairs	12.6 project stopping decision
+Final validated transportable candidates	0	candidate pairs	12.6 project stopping decision
+Within-section robust only	2	candidate pairs	12.6 project stopping decision
+Informative-null candidate cases	1	candidate pairs	12.6 primary pair catalog
+Measurement-limited candidate cases	2	candidate pairs	12.6 primary pair catalog
+Not-estimable final pair states	42	perturbation-response pairs	12.6 final evidence states
+Final Project 12 conclusion	VALIDATION_INFORMATION_LIMITED	project status	12.6 project stopping decision
+Project 13 final scientific classification	RESPONSE_ARCHITECTURE_UNSTABLE	branch status	13.F summary
+Project 13 final branch decision	BRANCH2_TERMINATED_REPLICATION_ONLY	branch status	13.F summary
