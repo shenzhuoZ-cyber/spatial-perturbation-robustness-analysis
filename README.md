@@ -110,4 +110,4 @@ Original public datasets should be obtained from their original repositories or 
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff). No `repository-code`, `date-released`, DOI, ORCID, journal, or affiliation field is included before publication.
+See [CITATION.cff](CITATION.cff). Release metadata includes version `1.0.0`, `repository-code`, and `date-released`; no DOI, ORCID, journal, or affiliation field is included.
